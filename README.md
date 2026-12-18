@@ -212,25 +212,25 @@ repository bytes, not authored lines or proficiency; forks are excluded and arch
 ### Repository line counts
 
 <!-- LOC_START -->
-**2,252,262** lines of code across **2,531,426** total lines in **47** repositories
+**2,265,450** lines of code across **2,550,944** total lines in **47** repositories
 
 | Language | Lines of Code | Share |
 | :-- | --: | --: |
-| JSON | 1,061,475 | 47.1% |
-| Java | 278,735 | 12.4% |
-| TypeScript | 232,272 | 10.3% |
+| JSON | 1,061,475 | 46.9% |
+| Java | 278,735 | 12.3% |
+| TypeScript | 232,907 | 10.3% |
+| Markdown | 130,097 | 5.7% |
 | Go | 124,928 | 5.5% |
-| Markdown | 117,493 | 5.2% |
-| HTML | 84,760 | 3.8% |
-| Python | 60,183 | 2.7% |
-| YAML | 41,981 | 1.9% |
+| HTML | 84,760 | 3.7% |
+| Python | 59,861 | 2.6% |
+| YAML | 41,982 | 1.9% |
 | JavaScript | 39,055 | 1.7% |
 | Luau | 36,115 | 1.6% |
 | Text | 26,298 | 1.2% |
 | CSV | 21,044 | 0.9% |
 
-*Last successful scan: 2026-12-17T13:46:29Z.*
-<!-- LOC_UPDATED: 2026-12-17T13:46:29Z -->
+*Last successful scan: 2026-12-18T13:22:27Z.*
+<!-- LOC_UPDATED: 2026-12-18T13:22:27Z -->
 <!-- LOC_END -->
 
 [![LOC refresh](https://github.com/JadenRazo/JadenRazo/actions/workflows/loc-counter.yml/badge.svg)](https://github.com/JadenRazo/JadenRazo/actions/workflows/loc-counter.yml)
