@@ -1,138 +1,93 @@
-<div align="center">
+<p>
+<a href="https://jadenrazo.dev/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/assets/banner/marble-run-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/assets/banner/marble-run-light.svg">
+  <img alt="Jaden Razo. I build reliable cloud systems. One machine in a marble run is knocked out, the other takes every marble, and a replacement arrives. Opens jadenrazo.dev, where you can knock one out yourself." src="https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/assets/banner/marble-run-light.svg" width="100%">
+</picture>
+</a>
+</p>
 
-# Jaden Razo
-
-I build apps, developer tools, and cloud infrastructure. I'm also the founder of
-[RaizHost](https://raizhost.com), where I build and host websites for local businesses.
-
+I'm a cloud and DevOps engineer, and the founder of [RaizHost](https://raizhost.com), where I
+build and host websites for local businesses. I also make developer tools.
 Some projects refuse to stay weekend projects.
 
+**Certified:** AWS Solutions Architect Associate, CompTIA Security+ and CompTIA Network+.<br>
+**Open to:** full-time cloud, DevOps, SRE and platform roles.
+
 [![Website](https://img.shields.io/badge/jadenrazo.dev-portfolio-2ea043?style=flat-square&logo=googlechrome&logoColor=white)](https://jadenrazo.dev/)
-[![RaizHost](https://img.shields.io/badge/raizhost.com-founder-2ea043?style=flat-square&logo=rocket&logoColor=white)](https://raizhost.com)
 [![LinkedIn](assets/badges/linkedin.svg)](https://linkedin.com/in/JadenRazo)
 [![Email](https://img.shields.io/badge/email-contact%40jadenrazo.dev-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:contact@jadenrazo.dev)
 
-</div>
+## Tools I use most
 
-## What I'm working on
+Pick one to see a public project that uses it.
 
-Three projects I'm especially enjoying right now:
+<a href="https://github.com/JadenRazo/sre-landing-zone"><img src="assets/tools/aws.svg" alt="AWS" width="128"></a>
+<a href="https://github.com/JadenRazo/azure-hub-spoke-network"><img src="assets/tools/azure.svg" alt="Azure" width="128"></a>
+<a href="https://github.com/JadenRazo/CloudCostMCP/tree/main/src/pricing/gcp"><img src="assets/tools/google-cloud.svg" alt="Google Cloud" width="128"></a>
+<a href="https://github.com/JadenRazo/eks-compute-operations-lab/blob/main/docs/architecture/terraform-adoption.md"><img src="assets/tools/terraform.svg" alt="Terraform" width="128"></a>
+<a href="https://github.com/JadenRazo/eks-compute-operations-lab"><img src="assets/tools/kubernetes.svg" alt="Kubernetes" width="128"></a>
+<a href="https://github.com/JadenRazo/TicketHacker"><img src="assets/tools/docker.svg" alt="Docker" width="128"></a>
+<br>
+<a href="https://github.com/JadenRazo/ssm-access-workbench"><img src="assets/tools/linux.svg" alt="Linux" width="128"></a>
+<a href="https://github.com/JadenRazo/llm-lint/tree/main/.github/workflows"><img src="assets/tools/github-actions.svg" alt="GitHub Actions" width="128"></a>
+<a href="https://github.com/JadenRazo/sre-reference-app/tree/main/app"><img src="assets/tools/python.svg" alt="Python" width="128"></a>
+<a href="https://github.com/JadenRazo/azure-hub-spoke-network/tree/main/scripts"><img src="assets/tools/bash.svg" alt="Bash" width="128"></a>
+<a href="https://github.com/JadenRazo/llm-lint"><img src="assets/tools/go.svg" alt="Go" width="128"></a>
+<a href="https://github.com/JadenRazo/llm-tracker"><img src="assets/tools/typescript.svg" alt="TypeScript" width="128"></a>
 
-- **RaizHost Business OS** — a platform in development for service businesses, starting
-  with bookings, scheduling, and the workflows around them.
-- **[RaizHost website editor](https://app.raizhost.com)** — helping business owners update
-  their content, preview changes, and publish their websites.
-  [How the editor works](https://github.com/JadenRazo/raizhost-architecture/blob/main/docs/app-raizhost-com.md).
-- **[LLM Tracker](https://llm.raizhost.com)** — bringing model comparisons, provider releases,
-  and practical references for Claude, OpenAI, and Gemini into one place.
+<details>
+<summary><strong>More languages and tools</strong></summary>
+<br>
 
-## Selected projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cjava%2Cpowershell%2Chtml%2Ccss%2Cswift%2Clua%2Ccloudflare%2Cpostgres%2Credis%2Csqlite%2Cdynamodb%2Creact%2Cnextjs%2Cnodejs%2Castro%2Cvue%2Cexpress%2Cvite%2Ctailwind%2Cgit%2Cgithub%2Cnpm%2Cvscode&amp;theme=dark&amp;perline=12">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cjava%2Cpowershell%2Chtml%2Ccss%2Cswift%2Clua%2Ccloudflare%2Cpostgres%2Credis%2Csqlite%2Cdynamodb%2Creact%2Cnextjs%2Cnodejs%2Castro%2Cvue%2Cexpress%2Cvite%2Ctailwind%2Cgit%2Cgithub%2Cnpm%2Cvscode&amp;theme=light&amp;perline=12">
+  <img alt="JavaScript, Java, PowerShell, HTML, CSS, Swift, Lua, Cloudflare, PostgreSQL, Redis, SQLite, DynamoDB, React, Next.js, Node.js, Astro, Vue, Express, Vite, Tailwind CSS, Git, GitHub, npm, and VS Code" src="https://skillicons.dev/icons?i=js%2Cjava%2Cpowershell%2Chtml%2Ccss%2Cswift%2Clua%2Ccloudflare%2Cpostgres%2Credis%2Csqlite%2Cdynamodb%2Creact%2Cnextjs%2Cnodejs%2Castro%2Cvue%2Cexpress%2Cvite%2Ctailwind%2Cgit%2Cgithub%2Cnpm%2Cvscode&amp;theme=light&amp;perline=12">
+</picture>
 
-### LLM Tracker
+<img alt="Claude Code, OpenAI Codex, and Gemini" height="48" src="generated/ai-tools.svg">
 
-Compare models, explore their strengths and tradeoffs, and follow provider releases and CLI
-updates. Curated model profiles sit alongside feeds collected on a schedule.
+</details>
 
-[Code](https://github.com/JadenRazo/llm-tracker) · [Explore the site](https://llm.raizhost.com) · [How it runs](https://github.com/JadenRazo/raizhost-architecture/blob/main/docs/llm-raizhost-com.md)
-
-### RaizHost architecture
-
-A public tour of the websites, owner editor, and AWS platform behind RaizHost. Follow an
-owner's edit through preview, GitHub, and deployment, with dated operating evidence and limits.
-
-[Architecture](https://github.com/JadenRazo/raizhost-architecture) · [Editor walkthrough](https://github.com/JadenRazo/raizhost-architecture/blob/main/docs/owner-publishing.md) · [Operating evidence](https://github.com/JadenRazo/raizhost-architecture/blob/main/docs/current-state.md)
-
-### llm-lint
-
-A configurable CLI for repository policies around AI-assisted development. Reports findings
-in SARIF and ships native Go binaries through npm, without postinstall scripts.
-
-[Code](https://github.com/JadenRazo/llm-lint) · [Try it with npm](https://www.npmjs.com/package/@jadenrazo/llm-lint) · [Quick start](https://github.com/JadenRazo/llm-lint#quick-start)
-
-### CloudCostMCP
-
-Estimate costs from Terraform plans across AWS, Azure, and GCP. The pricing-drift write-up
-follows a real defect through detection, fixes, live verification, and regression checks.
-
-[Code](https://github.com/JadenRazo/CloudCostMCP) · [npm package](https://www.npmjs.com/package/@jadenrazo/cloudcost-mcp) · [Incident write-up](https://github.com/JadenRazo/CloudCostMCP/blob/main/docs/incidents/2026-08-pricing-drift.md)
-
-### EKS Compute Operations Lab
-
-An AWS/Kubernetes lab exploring EC2 and Fargate operations: four controlled failure exercises
-and adoption of 23 existing resources into Terraform. Both clusters were removed after the exercises.
-
-[Code and evidence](https://github.com/JadenRazo/eks-compute-operations-lab) · [Service recovery](https://github.com/JadenRazo/eks-compute-operations-lab/blob/main/docs/incidents/INC-002-service-selector-mismatch.md) · [Terraform adoption](https://github.com/JadenRazo/eks-compute-operations-lab/blob/main/docs/architecture/terraform-adoption.md)
+## Projects to look at first
 
 ### SRE Reference App
 
-A controlled ECS task-stop exercise with a documented 78-second recovery, SLO burn-rate
-alarms, and a runbook. The write-up explains the lab conditions and measurement limits.
+I stopped one of two running copies of my own demo service on AWS while test traffic was
+flowing. It was steady again after 78 seconds. The banner above is that exercise, with marbles.
 
-[Code](https://github.com/JadenRazo/sre-reference-app) · [Failure exercise](https://github.com/JadenRazo/sre-reference-app/blob/main/docs/chaos-experiments.md) · [Runbook](https://github.com/JadenRazo/sre-reference-app/blob/main/runbooks/high-latency.md)
+[Code](https://github.com/JadenRazo/sre-reference-app) · [What happened](https://github.com/JadenRazo/sre-reference-app/blob/main/docs/chaos-experiments.md) · [Runbook](https://github.com/JadenRazo/sre-reference-app/blob/main/runbooks/high-latency.md)
 
-## Live projects
+### EKS Compute Operations Lab
 
-- **[RaizHost](https://raizhost.com)** — websites and hosting for local businesses.
-- **[Website editor](https://app.raizhost.com)** — the owner portal for RaizHost client sites; sign-in required.
-- **[LLM Tracker](https://llm.raizhost.com)** — model comparisons, release feeds, and AI tooling references.
-- **[My portfolio](https://jadenrazo.dev/)** — more about me and my projects.
-- **[Showers Auto Detail](https://showersautodetail.com)** — a client website I maintain.
+The same Kubernetes workload on EC2 and on Fargate, with four failures caused on purpose and
+then fixed. I also brought 23 existing AWS resources under Terraform. Both clusters were
+removed after the exercises; the evidence stays.
 
-[Service status and incident history](https://status.raizhost.com)
+[Code and evidence](https://github.com/JadenRazo/eks-compute-operations-lab) · [Service recovery](https://github.com/JadenRazo/eks-compute-operations-lab/blob/main/docs/incidents/INC-002-service-selector-mismatch.md) · [Terraform adoption](https://github.com/JadenRazo/eks-compute-operations-lab/blob/main/docs/architecture/terraform-adoption.md)
 
-## How I work
+### CloudCostMCP
 
-- Prefer Terraform, OIDC, least-privilege workflow permissions, and repeatable CI over stored
-  deployment credentials or console-only changes.
-- Treat cost, rollback, security, and operational ownership as design inputs, not cleanup after
-  launch.
-- Define the reliability target, instrument it, inject a controlled failure, and keep the
-  measurement and corrective action beside the code.
-- Publish limitations and failed hypotheses so architecture intent is never mistaken for measured
-  evidence.
+Estimates what Terraform code will cost on AWS, Azure and Google Cloud before anything is
+built. The write-up follows a real pricing bug from detection to the fix.
 
-## Tech stack
+[Code](https://github.com/JadenRazo/CloudCostMCP) · [npm package](https://www.npmjs.com/package/@jadenrazo/cloudcost-mcp) · [A pricing bug, start to end](https://github.com/JadenRazo/CloudCostMCP/blob/main/docs/incidents/2026-08-pricing-drift.md)
 
-A few of the technologies behind the projects above:
+### llm-lint
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Caws%2Cterraform%2Cdocker%2Ckubernetes%2Cgithubactions%2Cpostgres%2Cnextjs%2Creact%2Clinux&amp;perline=6&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Caws%2Cterraform%2Cdocker%2Ckubernetes%2Cgithubactions%2Cpostgres%2Cnextjs%2Creact%2Clinux&amp;perline=6&amp;theme=light">
-  <img alt="Go, TypeScript, Python, AWS, Terraform, Docker, Kubernetes, GitHub Actions, PostgreSQL, Next.js, React, and Linux" src="https://skillicons.dev/icons?i=go,ts,py,aws,terraform,docker,kubernetes,githubactions,postgres,nextjs,react,linux&amp;perline=6">
-</picture>
+Finds AI tool files and commit markers that don't belong in a repository, explains why, and
+can preview the fix. Written in Go, with results GitHub code scanning can read (SARIF).
 
-<details>
-<summary><strong>More technologies and tools</strong></summary>
+[Code](https://github.com/JadenRazo/llm-lint) · [npm package](https://www.npmjs.com/package/@jadenrazo/llm-lint) · [Quick start](https://github.com/JadenRazo/llm-lint#quick-start)
 
-<strong>Languages</strong>
+### LLM Tracker
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cpy%2Cts%2Cjava%2Cjs%2Cbash%2Cpowershell%2Chtml%2Ccss%2Cswift%2Clua%2Cmd&theme=dark&perline=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cpy%2Cts%2Cjava%2Cjs%2Cbash%2Cpowershell%2Chtml%2Ccss%2Cswift%2Clua%2Cmd&theme=light&perline=6">
-  <img alt="Go, Python, TypeScript, Java, JavaScript, Bash, PowerShell, HTML, CSS, Swift, Lua, and Markdown" src="https://skillicons.dev/icons?i=go,py,ts,java,js,bash,powershell,html,css,swift,lua,md&perline=6">
-</picture>
+Compares Claude, OpenAI and Gemini models and follows their releases, using sources checked
+on a schedule.
 
-<strong>Cloud & infrastructure</strong>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cterraform%2Cdocker%2Ckubernetes%2Cgithubactions%2Clinux%2Cazure%2Cgcp%2Ccloudflare&theme=dark&perline=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cterraform%2Cdocker%2Ckubernetes%2Cgithubactions%2Clinux%2Cazure%2Cgcp%2Ccloudflare&theme=light&perline=6">
-  <img alt="AWS, Terraform, Docker, Kubernetes, GitHub Actions, Linux, Azure, Google Cloud, and Cloudflare" src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,githubactions,linux,azure,gcp,cloudflare&perline=6">
-</picture>
-
-<strong>Data & web</strong>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Credis%2Csqlite%2Cdynamodb%2Creact%2Cnextjs%2Cnodejs%2Castro%2Cvue%2Cexpress%2Cvite%2Ctailwind&theme=dark&perline=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Credis%2Csqlite%2Cdynamodb%2Creact%2Cnextjs%2Cnodejs%2Castro%2Cvue%2Cexpress%2Cvite%2Ctailwind&theme=light&perline=6">
-  <img alt="PostgreSQL, Redis, SQLite, DynamoDB, React, Next.js, Node.js, Astro, Vue, Express, Vite, and Tailwind CSS" src="https://skillicons.dev/icons?i=postgres,redis,sqlite,dynamodb,react,nextjs,nodejs,astro,vue,express,vite,tailwind&perline=6">
-</picture>
-
-<strong>Tooling</strong>
-
-<img alt="Git, GitHub, npm, and VS Code" height="48" src="https://skillicons.dev/icons?i=git,github,npm,vscode&perline=6"> <img alt="Claude Code, OpenAI Codex, and Gemini" height="48" src="https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/generated/ai-tools.svg">
-
-</details>
+[Open the site](https://llm.raizhost.com) · [Code](https://github.com/JadenRazo/llm-tracker)
 
 <details>
 <summary><strong>Full project directory</strong>: cloud &amp; SRE, tooling, web, game servers</summary>
@@ -168,16 +123,34 @@ A few of the technologies behind the projects above:
 
 </details>
 
-## Get in touch
+## What I'm working on
 
-For questions, ideas, or collaboration, [email me](mailto:contact@jadenrazo.dev) or
-[connect on LinkedIn](https://linkedin.com/in/JadenRazo).
-I'm also open to full-time cloud/DevOps roles and SRE or platform teams.
+- **RaizHost Business OS**: a platform in development for service businesses, starting with
+  bookings and scheduling.
+- **[RaizHost website editor](https://app.raizhost.com)**: where client business owners change
+  their own pages, preview them and publish. Sign-in required.
+- **[Showers Auto Detail](https://showersautodetail.com)**: a client website I maintain.
+
+You can check whether my services are up on the [status page](https://status.raizhost.com).
+
+## How I work
+
+- I prefer Terraform, repeatable CI and short-lived OIDC credentials over stored keys and
+  changes made by hand in a console.
+- Cost, rollback, security and who owns the system are part of the design, not cleanup after launch.
+- I set a reliability target, measure it, then break something on purpose to see if it holds.
+- I publish the limits and the ideas that failed, next to the code.
 
 ## Activity
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/output/github-snake.svg">
+  <img alt="A snake eating Jaden Razo's GitHub contribution graph, with a running count of contributions consumed over the past year" src="https://raw.githubusercontent.com/JadenRazo/JadenRazo/output/github-snake.svg">
+</picture>
+
 <details>
-<summary><strong>Activity and stats</strong>: contributions, languages, streaks, and repository line counts</summary>
+<summary><strong>Stats</strong>: contributions, languages, streaks, and repository line counts</summary>
 
 <!-- STATS_START -->
 *Last successful refresh: **2026-12-27 22:27:46 UTC**. Scheduled every six hours.*
@@ -242,13 +215,3 @@ These counts inventory repository contents; they are not lines I personally auth
 [![Snake refresh](https://github.com/JadenRazo/JadenRazo/actions/workflows/snake.yml/badge.svg)](https://github.com/JadenRazo/JadenRazo/actions/workflows/snake.yml)
 
 </details>
-
-A snake eats my contribution graph, counting contributions as it goes. It starts with four
-segments, grows every eight occupied cells up to twelve, and resets when the animation loops.
-Its route is regenerated four times a day; updates can be delayed.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/output/github-snake.svg">
-  <img alt="A snake eating Jaden Razo's GitHub contribution graph, with a running count of contributions consumed over the past year" src="https://raw.githubusercontent.com/JadenRazo/JadenRazo/output/github-snake.svg">
-</picture>
