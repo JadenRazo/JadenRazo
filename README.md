@@ -1,9 +1,9 @@
 <p>
 <a href="https://jadenrazo.dev/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/banner/marble-run-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/banner/marble-run-light.svg">
-  <img alt="Jaden Razo. I build reliable cloud systems. One machine in a marble run is knocked out, the other takes every marble, and a replacement arrives. Opens jadenrazo.dev, where you can knock one out yourself." src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/banner/marble-run-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@c83d281b35d3fb13b62b506288b138973b284b20/assets/banner/marble-run-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@c83d281b35d3fb13b62b506288b138973b284b20/assets/banner/marble-run-light.svg">
+  <img alt="Jaden Razo. I build reliable cloud systems. One machine in a marble run is knocked out, the other takes every marble, and a replacement arrives. Opens jadenrazo.dev, where you can knock one out yourself." src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@c83d281b35d3fb13b62b506288b138973b284b20/assets/banner/marble-run-light.svg" width="100%">
 </picture>
 </a>
 </p>
