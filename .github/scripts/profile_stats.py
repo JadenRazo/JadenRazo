@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 import subprocess
 import time
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[2]
 START = "<!-- STATS_START -->"
@@ -17,7 +18,9 @@ END = "<!-- STATS_END -->"
 PROFILE = "https://github.com/JadenRazo"
 REPO = f"{PROFILE}/JadenRazo"
 # GitHub's raw file host sometimes refuses picture requests, so the README uses jsDelivr.
-CDN = "https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@main/generated"
+# Addresses name a commit, never a branch: GitHub and jsDelivr both keep old branch files for a while.
+CDN = "https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo"
+COMMIT = r"[0-9a-f]{40}"
 
 
 def graphql(query, **variables):
@@ -247,7 +250,7 @@ def render_cards(snapshot):
     return cards
 
 
-def stats_block(snapshot, cards):
+def stats_block(snapshot, cards, commit):
     m = metrics(snapshot)
     updated = snapshot["generated_at"].replace("T", " ").replace("Z", " UTC")
     lines = [START, f'*Last successful refresh: **{updated}**. Scheduled every six hours.*', '',
@@ -260,7 +263,7 @@ def stats_block(snapshot, cards):
                       ("streak", "Total contributions, current streak, and longest streak")]:
         def url(theme):
             name = f"{kind}-{theme}.svg"
-            return f'{CDN}/{name}?v={sha256(cards[name].encode()).hexdigest()[:16]}'
+            return f'{CDN}@{commit}/{name}?v={sha256(cards[name].encode()).hexdigest()[:16]}'
         lines.extend(['<picture>',
                       f'  <source media="(prefers-color-scheme: dark)" srcset="{url("dark")}">',
                       f'  <source media="(prefers-color-scheme: light)" srcset="{url("light")}">',
@@ -282,18 +285,49 @@ def replace_block(readme, block):
     return result
 
 
-def version_snake(readme, snapshot):
-    """A new address after every refresh, so browsers do not keep an old snake for days."""
-    version = re.sub(r"\D", "", snapshot["generated_at"])[:12]
-    result, count = re.subn(r'(@output/github-snake(?:-dark)?\.svg)(?:\?v=\d*)?(?=")',
-                            rf"\g<1>?v={version}", readme)
+def pinned_commit(readme, names):
+    """The one commit that the README's addresses for these pictures name."""
+    found = re.findall(re.escape(CDN) + rf"@({COMMIT})/(?:{names})[.?]", readme)
+    if not found or len(set(found)) != 1:
+        raise ValueError(f"Expected one commit in the README addresses of {names}")
+    return found[0]
+
+
+def updated_readme(readme, snapshot, cards, commit=None):
+    commit = commit or pinned_commit(readme, r"(?:stats|top-langs|streak)-(?:dark|light)")
+    return replace_block(readme, stats_block(snapshot, cards, commit))
+
+
+def download(url):
+    for attempt in range(4):
+        try:
+            with urlopen(Request(url, headers={"User-Agent": "profile-readme"}), timeout=30) as response:
+                return response.read()
+        except OSError:
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+
+
+def pin(root, commit, snake_commit, fetch=download):
+    """Point the README at published pictures, but only once jsDelivr serves exactly those files."""
+    for value in (commit, snake_commit):
+        if not re.fullmatch(COMMIT, value):
+            raise ValueError(f"Not a full commit hash: {value!r}")
+    snapshot = json.loads((root / "generated/profile-stats.json").read_text())
+    cards = render_cards(snapshot)
+    for name, content in cards.items():
+        if fetch(f"{CDN}@{commit}/{name}") != content.encode():
+            raise ValueError(f"jsDelivr does not serve the new {name}")
+    for name in ("github-snake.svg", "github-snake-dark.svg"):
+        if not fetch(f"{CDN}@{snake_commit}/{name}").rstrip().endswith(b"</svg>"):
+            raise ValueError(f"jsDelivr does not serve a complete {name}")
+    readme = updated_readme((root / "README.md").read_text(), snapshot, cards, commit)
+    readme, count = re.subn(re.escape(CDN) + rf"@{COMMIT}/(?=github-snake)", f"{CDN}@{snake_commit}/", readme)
     if count != 3:
         raise ValueError("Expected three snake addresses in README.md")
-    return result
-
-
-def updated_readme(readme, snapshot, cards):
-    return version_snake(replace_block(readme, stats_block(snapshot, cards)), snapshot)
+    (root / "README.md").write_text(readme)
+    print("README points at pictures that jsDelivr serves")
 
 
 def check(root, now):
@@ -304,6 +338,7 @@ def check(root, now):
         if (root / "generated" / name).read_text() != content:
             raise ValueError(f"{name} does not match the contribution snapshot")
     readme = (root / "README.md").read_text()
+    pinned_commit(readme, r"github-snake(?:-dark)?")
     if updated_readme(readme, snapshot, cards) != readme:
         raise ValueError("README numbers, timestamp or image versions do not match the snapshot")
     print(f'Validated six cards and README against snapshot {snapshot["generated_at"]}')
@@ -312,8 +347,13 @@ def check(root, now):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--pin", nargs=2, metavar=("CARDS_COMMIT", "SNAKE_COMMIT"))
     args = parser.parse_args()
     now = datetime.now(timezone.utc)
+    if args.pin:
+        pin(ROOT, *args.pin)
+        check(ROOT, now)
+        return
     if args.check:
         check(ROOT, now)
         return

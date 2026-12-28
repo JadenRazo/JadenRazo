@@ -90,13 +90,12 @@ class ValidationTests(unittest.TestCase):
             for name, card in cards.items():
                 (root / "generated" / name).write_text(card)
             (root / "generated/profile-stats.json").write_text(json.dumps(self.data))
-            block = stats.stats_block(self.data, cards)
+            block = stats.stats_block(self.data, cards, "a" * 40)
             self.assertIn('https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-stats.yml/badge.svg', block)
             self.assertNotIn('https://github.com/JadenRazo/actions/', block)
-            snake = ('"x@output/github-snake-dark.svg" "x@output/github-snake.svg?v=1" '
-                     '"x@output/github-snake.svg"')
-            page = stats.version_snake("before\n" + block + "\n" + snake, self.data)
-            self.assertEqual(page.count('.svg?v=202609241200"'), 3)
+            old = f'"{stats.CDN}@{"b" * 40}/github-snake'
+            snake = f'{old}-dark.svg" {old}.svg" {old}.svg"'
+            page = "before\n" + block + "\n" + snake
             (root / "README.md").write_text(page)
             stats.check(root, self.now)
             # A readable SVG with stale values must fail, not just pass XML validation.
@@ -104,11 +103,35 @@ class ValidationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 stats.check(root, self.now)
             (root / "generated/streak-light.svg").write_text(cards["streak-light.svg"])
-            for stale in (page.replace(block, block.replace("?v=", "?old=")),
-                          page.replace("?v=202609241200", "?v=1"), block):
+            for stale in (page.replace("?v=", "?old="), page.replace("a" * 40, "main"),
+                          page.replace("a" * 40, "c" * 40, 1), page.replace("b" * 40, "output"), block):
                 (root / "README.md").write_text(stale)
                 with self.assertRaises(ValueError):
                     stats.check(root, self.now)
+
+    def test_readme_moves_only_to_pictures_that_are_served(self):
+        cards = stats.render_cards(self.data)
+        old = f'"{stats.CDN}@{"b" * 40}/github-snake'
+        page = stats.stats_block(self.data, cards, "a" * 40) + f'\n{old}-dark.svg" {old}.svg" {old}.svg"'
+
+        def serve(url):
+            commit, name = url.rsplit("@", 1)[1].split("/")
+            self.assertEqual(commit, ("d" if "snake" in name else "c") * 40)
+            return cards[name].encode() if name in cards else b"<svg></svg>\n"
+
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / "generated").mkdir()
+            (root / "generated/profile-stats.json").write_text(json.dumps(self.data))
+            (root / "README.md").write_text(page)
+            for bad in (lambda url: b"<svg>old</svg>", lambda url: serve(url) if "snake" not in url else b"<svg>cut"):
+                with self.assertRaises(ValueError):
+                    stats.pin(root, "c" * 40, "d" * 40, bad)
+            with self.assertRaises(ValueError):
+                stats.pin(root, "main", "d" * 40, serve)
+            self.assertEqual((root / "README.md").read_text(), page)
+            stats.pin(root, "c" * 40, "d" * 40, serve)
+            self.assertEqual((root / "README.md").read_text(), page.replace("a" * 40, "c" * 40).replace("b" * 40, "d" * 40))
 
     def test_bad_readme_markers_fail_without_overwriting_other_content(self):
         for text in ("no markers", stats.START + stats.START + stats.END, stats.END + stats.START):

@@ -13,8 +13,8 @@ own file server sometimes refuses picture requests, which leaves a broken image 
 
 - **Banner, tiles, LinkedIn badge and AI tools strip** are pinned to one commit. After changing a
   picture, commit it first, then put the new commit hash in its address in the root README.
-- **Stats cards and snake** follow a branch, because they change every six hours. Their workflows
-  tell jsDelivr to fetch the new files, and each stats refresh gives them a new version number.
+- **Stats cards and snake** change every six hours. They live on the `cards` and `output` branches,
+  and each stats refresh pins the README to the newest commit of both.
 
 ## Tool tiles
 

@@ -44,20 +44,20 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md generated/stats-*.svg generated/streak-*.svg generated/top-langs-*.svg generated/profile-stats.json
+          pictures=(generated/stats-*.svg generated/streak-*.svg generated/top-langs-*.svg)
+          git add README.md "${pictures[@]}" generated/profile-stats.json
           if git diff --cached --quiet; then
             exit 0
           fi
+          # Publish the cards as one commit on their own branch, then let the README name that commit.
+          tree=$(for f in "${pictures[@]}"; do printf '100644 blob %s\t%s\n' "$(git rev-parse ":$f")" "$(basename "$f")"; done | git mktree)
+          cards=$(git commit-tree "$tree" -m "chore: publish profile cards")
+          git push --force origin "$cards:refs/heads/cards"
+          snake=$(git ls-remote --exit-code origin refs/heads/output | cut -f1)
+          python3 .github/scripts/profile_stats.py --pin "$cards" "$snake"
+          git add README.md
           git commit -m "chore: refresh profile statistics"
           # A conflict fails visibly; never force-push over a human edit.
           git pull --rebase origin main
           python3 .github/scripts/profile_stats.py --check
           git push origin HEAD:main
-
-      # jsDelivr keeps branch files for up to 12 hours unless it is told to fetch them again.
-      - name: Refresh the cards on jsDelivr
-        continue-on-error: true
-        run: |
-          for f in generated/{stats,top-langs,streak}-{light,dark}.svg; do
-            curl -fsS --retry 3 --max-time 30 -o /dev/null "https://purge.jsdelivr.net/gh/JadenRazo/JadenRazo@main/$f"
-          done
