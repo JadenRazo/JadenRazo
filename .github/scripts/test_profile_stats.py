@@ -93,16 +93,22 @@ class ValidationTests(unittest.TestCase):
             block = stats.stats_block(self.data, cards)
             self.assertIn('https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-stats.yml/badge.svg', block)
             self.assertNotIn('https://github.com/JadenRazo/actions/', block)
-            (root / "README.md").write_text("before\n" + block + "\nafter")
+            snake = ('"x@output/github-snake-dark.svg" "x@output/github-snake.svg?v=1" '
+                     '"x@output/github-snake.svg"')
+            page = stats.version_snake("before\n" + block + "\n" + snake, self.data)
+            self.assertEqual(page.count('.svg?v=202609241200"'), 3)
+            (root / "README.md").write_text(page)
             stats.check(root, self.now)
             # A readable SVG with stale values must fail, not just pass XML validation.
             (root / "generated/streak-light.svg").write_text('<svg xmlns="http://www.w3.org/2000/svg"/>')
             with self.assertRaises(ValueError):
                 stats.check(root, self.now)
             (root / "generated/streak-light.svg").write_text(cards["streak-light.svg"])
-            (root / "README.md").write_text(block.replace("?v=", "?old="))
-            with self.assertRaises(ValueError):
-                stats.check(root, self.now)
+            for stale in (page.replace(block, block.replace("?v=", "?old=")),
+                          page.replace("?v=202609241200", "?v=1"), block):
+                (root / "README.md").write_text(stale)
+                with self.assertRaises(ValueError):
+                    stats.check(root, self.now)
 
     def test_bad_readme_markers_fail_without_overwriting_other_content(self):
         for text in ("no markers", stats.START + stats.START + stats.END, stats.END + stats.START):
