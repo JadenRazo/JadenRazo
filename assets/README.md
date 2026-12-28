@@ -20,5 +20,7 @@ The logos belong to their owners.
 ## Banner
 
 The banner redraws the marble run on [jadenrazo.dev](https://jadenrazo.dev/) and repeats every
-20 seconds. It stands still for visitors who ask their system for less motion. The lettering is
+20 seconds. It rests for the first four seconds, because GitHub's own scripts block the page
+while it loads and any movement would stutter. It stands still for visitors who ask their
+system for less motion. The lettering is
 [Archivo](https://github.com/Omnibus-Type/Archivo), stored as shapes, so no font is loaded.
