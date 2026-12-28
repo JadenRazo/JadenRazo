@@ -16,7 +16,8 @@ START = "<!-- STATS_START -->"
 END = "<!-- STATS_END -->"
 PROFILE = "https://github.com/JadenRazo"
 REPO = f"{PROFILE}/JadenRazo"
-RAW = "https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/generated"
+# GitHub's raw file host sometimes refuses picture requests, so the README uses jsDelivr.
+CDN = "https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@main/generated"
 
 
 def graphql(query, **variables):
@@ -259,7 +260,7 @@ def stats_block(snapshot, cards):
                       ("streak", "Total contributions, current streak, and longest streak")]:
         def url(theme):
             name = f"{kind}-{theme}.svg"
-            return f'{RAW}/{name}?v={sha256(cards[name].encode()).hexdigest()[:16]}'
+            return f'{CDN}/{name}?v={sha256(cards[name].encode()).hexdigest()[:16]}'
         lines.extend(['<picture>',
                       f'  <source media="(prefers-color-scheme: dark)" srcset="{url("dark")}">',
                       f'  <source media="(prefers-color-scheme: light)" srcset="{url("light")}">',
@@ -281,6 +282,20 @@ def replace_block(readme, block):
     return result
 
 
+def version_snake(readme, snapshot):
+    """A new address after every refresh, so browsers do not keep an old snake for days."""
+    version = re.sub(r"\D", "", snapshot["generated_at"])[:12]
+    result, count = re.subn(r'(@output/github-snake(?:-dark)?\.svg)(?:\?v=\d*)?(?=")',
+                            rf"\g<1>?v={version}", readme)
+    if count != 3:
+        raise ValueError("Expected three snake addresses in README.md")
+    return result
+
+
+def updated_readme(readme, snapshot, cards):
+    return version_snake(replace_block(readme, stats_block(snapshot, cards)), snapshot)
+
+
 def check(root, now):
     snapshot = json.loads((root / "generated/profile-stats.json").read_text())
     validate_snapshot(snapshot, now)
@@ -289,7 +304,7 @@ def check(root, now):
         if (root / "generated" / name).read_text() != content:
             raise ValueError(f"{name} does not match the contribution snapshot")
     readme = (root / "README.md").read_text()
-    if replace_block(readme, stats_block(snapshot, cards)) != readme:
+    if updated_readme(readme, snapshot, cards) != readme:
         raise ValueError("README numbers, timestamp or image versions do not match the snapshot")
     print(f'Validated six cards and README against snapshot {snapshot["generated_at"]}')
 
@@ -305,7 +320,7 @@ def main():
     snapshot = fetch_snapshot(now)
     cards = render_cards(snapshot)
     # Complete all fetches, validation and rendering before touching published files.
-    readme = replace_block((ROOT / "README.md").read_text(), stats_block(snapshot, cards))
+    readme = updated_readme((ROOT / "README.md").read_text(), snapshot, cards)
     for name, content in cards.items():
         (ROOT / "generated" / name).write_text(content)
     (ROOT / "generated/profile-stats.json").write_text(json.dumps(snapshot, indent=2) + '\n')

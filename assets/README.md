@@ -8,13 +8,13 @@
 
 ## Where the pictures load from
 
-The root README loads the banner, the tiles and the AI tools strip through
-[jsDelivr](https://www.jsdelivr.com/github), pinned to one commit of this repository. GitHub's own
-file server sometimes refuses picture requests, which leaves a broken image on the profile.
+The root README loads its pictures through [jsDelivr](https://www.jsdelivr.com/github). GitHub's
+own file server sometimes refuses picture requests, which leaves a broken image on the profile.
 
-After changing a picture, commit it first, then put the new commit hash in every
-`cdn.jsdelivr.net` address in the root README. The stats cards and the snake change every six
-hours, so they still load from GitHub.
+- **Banner, tiles, LinkedIn badge and AI tools strip** are pinned to one commit. After changing a
+  picture, commit it first, then put the new commit hash in its address in the root README.
+- **Stats cards and snake** follow a branch, because they change every six hours. Their workflows
+  tell jsDelivr to fetch the new files, and each stats refresh gives them a new version number.
 
 ## Tool tiles
 
