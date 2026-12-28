@@ -1,0 +1,24 @@
+# Profile artwork
+
+| Folder | What it is |
+| :-- | :-- |
+| `banner/` | The animated banner at the top of the profile, one file for each GitHub theme |
+| `tools/` | The tiles under **Tools I use most** |
+| `badges/` | Static badges, described in [their own notes](badges/README.md) |
+
+## Tool tiles
+
+Each tile is one hand-editable SVG: a coloured card, an icon and a text label. To add a
+tool, copy a tile, change the label, the two card colours and the inner `<svg>`, then add it
+to the root README with a link to a public project that uses the tool. Keep the number of
+tiles even in both rows: six fit on a desktop row and two on a phone.
+
+The icons come from [skill-icons](https://github.com/tandpfun/skill-icons), copyright (c) 2022
+tandpfun, used under the [MIT License](https://github.com/tandpfun/skill-icons/blob/main/LICENSE).
+The logos belong to their owners.
+
+## Banner
+
+The banner redraws the marble run on [jadenrazo.dev](https://jadenrazo.dev/) and repeats every
+20 seconds. It stands still for visitors who ask their system for less motion. The lettering is
+[Archivo](https://github.com/Omnibus-Type/Archivo), stored as shapes, so no font is loaded.
