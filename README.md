@@ -1,9 +1,9 @@
 <p>
 <a href="https://jadenrazo.dev/">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/assets/banner/marble-run-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/assets/banner/marble-run-light.svg">
-  <img alt="Jaden Razo. I build reliable cloud systems. One machine in a marble run is knocked out, the other takes every marble, and a replacement arrives. Opens jadenrazo.dev, where you can knock one out yourself." src="https://raw.githubusercontent.com/JadenRazo/JadenRazo/main/assets/banner/marble-run-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/banner/marble-run-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/banner/marble-run-light.svg">
+  <img alt="Jaden Razo. I build reliable cloud systems. One machine in a marble run is knocked out, the other takes every marble, and a replacement arrives. Opens jadenrazo.dev, where you can knock one out yourself." src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/banner/marble-run-light.svg" width="100%">
 </picture>
 </a>
 </p>
@@ -23,19 +23,19 @@ Some projects refuse to stay weekend projects.
 
 Pick one to see a public project that uses it.
 
-<a href="https://github.com/JadenRazo/sre-landing-zone"><img src="assets/tools/aws.svg" alt="AWS" width="128"></a>
-<a href="https://github.com/JadenRazo/azure-hub-spoke-network"><img src="assets/tools/azure.svg" alt="Azure" width="128"></a>
-<a href="https://github.com/JadenRazo/CloudCostMCP/tree/main/src/pricing/gcp"><img src="assets/tools/google-cloud.svg" alt="Google Cloud" width="128"></a>
-<a href="https://github.com/JadenRazo/eks-compute-operations-lab/blob/main/docs/architecture/terraform-adoption.md"><img src="assets/tools/terraform.svg" alt="Terraform" width="128"></a>
-<a href="https://github.com/JadenRazo/eks-compute-operations-lab"><img src="assets/tools/kubernetes.svg" alt="Kubernetes" width="128"></a>
-<a href="https://github.com/JadenRazo/TicketHacker"><img src="assets/tools/docker.svg" alt="Docker" width="128"></a>
+<a href="https://github.com/JadenRazo/sre-landing-zone"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/aws.svg" alt="AWS" width="128"></a>
+<a href="https://github.com/JadenRazo/azure-hub-spoke-network"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/azure.svg" alt="Azure" width="128"></a>
+<a href="https://github.com/JadenRazo/sre-reference-app-gke"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/google-cloud.svg" alt="Google Cloud" width="128"></a>
+<a href="https://github.com/JadenRazo/eks-compute-operations-lab/blob/main/docs/architecture/terraform-adoption.md"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/terraform.svg" alt="Terraform" width="128"></a>
+<a href="https://github.com/JadenRazo/eks-compute-operations-lab"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/kubernetes.svg" alt="Kubernetes" width="128"></a>
+<a href="https://github.com/JadenRazo/TicketHacker"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/docker.svg" alt="Docker" width="128"></a>
 <br>
-<a href="https://github.com/JadenRazo/ssm-access-workbench"><img src="assets/tools/linux.svg" alt="Linux" width="128"></a>
-<a href="https://github.com/JadenRazo/llm-lint/tree/main/.github/workflows"><img src="assets/tools/github-actions.svg" alt="GitHub Actions" width="128"></a>
-<a href="https://github.com/JadenRazo/sre-reference-app/tree/main/app"><img src="assets/tools/python.svg" alt="Python" width="128"></a>
-<a href="https://github.com/JadenRazo/azure-hub-spoke-network/tree/main/scripts"><img src="assets/tools/bash.svg" alt="Bash" width="128"></a>
-<a href="https://github.com/JadenRazo/llm-lint"><img src="assets/tools/go.svg" alt="Go" width="128"></a>
-<a href="https://github.com/JadenRazo/llm-tracker"><img src="assets/tools/typescript.svg" alt="TypeScript" width="128"></a>
+<a href="https://github.com/JadenRazo/ssm-access-workbench"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/linux.svg" alt="Linux" width="128"></a>
+<a href="https://github.com/JadenRazo/llm-lint/tree/main/.github/workflows"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/github-actions.svg" alt="GitHub Actions" width="128"></a>
+<a href="https://github.com/JadenRazo/sre-reference-app/tree/main/app"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/python.svg" alt="Python" width="128"></a>
+<a href="https://github.com/JadenRazo/azure-hub-spoke-network/tree/main/scripts"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/bash.svg" alt="Bash" width="128"></a>
+<a href="https://github.com/JadenRazo/llm-lint"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/go.svg" alt="Go" width="128"></a>
+<a href="https://github.com/JadenRazo/llm-tracker"><img src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/assets/tools/typescript.svg" alt="TypeScript" width="128"></a>
 
 <details>
 <summary><strong>More languages and tools</strong></summary>
@@ -47,7 +47,7 @@ Pick one to see a public project that uses it.
   <img alt="JavaScript, Java, PowerShell, HTML, CSS, Swift, Lua, Cloudflare, PostgreSQL, Redis, SQLite, DynamoDB, React, Next.js, Node.js, Astro, Vue, Express, Vite, Tailwind CSS, Git, GitHub, npm, and VS Code" src="https://skillicons.dev/icons?i=js%2Cjava%2Cpowershell%2Chtml%2Ccss%2Cswift%2Clua%2Ccloudflare%2Cpostgres%2Credis%2Csqlite%2Cdynamodb%2Creact%2Cnextjs%2Cnodejs%2Castro%2Cvue%2Cexpress%2Cvite%2Ctailwind%2Cgit%2Cgithub%2Cnpm%2Cvscode&amp;theme=light&amp;perline=12">
 </picture>
 
-<img alt="Claude Code, OpenAI Codex, and Gemini" height="48" src="generated/ai-tools.svg">
+<img alt="Claude Code, OpenAI Codex, and Gemini" height="48" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4f9ab3eb36b3bfc09a0a36acf575a40ec7d5c810/generated/ai-tools.svg">
 
 </details>
 
@@ -98,6 +98,7 @@ on a schedule.
 | Repository | Description |
 | :-- | :-- |
 | [sre-landing-zone](https://github.com/JadenRazo/sre-landing-zone) | AWS landing-zone lab modeling five accounts, Pilot Light DR, CloudFront/WAF/Cognito edge controls, and cross-account auto-stop. |
+| [sre-reference-app-gke](https://github.com/JadenRazo/sre-reference-app-gke) | The SRE Reference App service rebuilt on GKE Autopilot, with SLO burn-rate alerts, keyless deploys, and a measured failure experiment. A short lab from December 2026. |
 | [ssm-access-workbench](https://github.com/JadenRazo/ssm-access-workbench) | PowerShell toolkit for MobaXterm SSH/SFTP to Linux EC2 through IAM Identity Center and Session Manager, with scoped IAM policies and console runbooks. |
 | [aws-supply-chain-security](https://github.com/JadenRazo/aws-supply-chain-security) | Container supply-chain stack with syft SBOMs, grype scans, and keyless cosign signing through GitHub OIDC. |
 | [zeroday-release-verifier](https://github.com/JadenRazo/zeroday-release-verifier) | Verifies public release files and patch notes against supplied SHA-256 hashes; a delivery check, not a build or signing system. |
