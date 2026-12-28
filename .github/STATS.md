@@ -36,9 +36,10 @@ The JSON stores only daily aggregate counts and public repository/language aggre
 It also runs on relevant changes to main. All API requests, calendar coverage, totals, repository
 pagination and rendering are validated before writing files. HTTP/API or partial-data failures
 fail the job and retain the previous committed snapshot. Both color themes, the JSON receipt,
-README text and image versions are committed together. The images load through jsDelivr, and the
-workflow asks it to fetch the new files after each push. The image URLs include content hashes
-so GitHub's image proxy gets a new URL after every refresh. The snake's URLs carry the refresh time.
+README text and image versions are committed together. The images load through jsDelivr. The
+workflow publishes the cards to the `cards` branch, checks that jsDelivr serves exactly those
+files, and only then moves the README to that commit, together with the newest snake commit on
+`output`. A picture address therefore never changes its content, and every refresh gets a new one.
 
 Every card and the README show their last successful refresh time, with text totals available
 even if images cannot load. The live calendar link remains the source for activity since that
