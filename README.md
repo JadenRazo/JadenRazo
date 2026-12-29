@@ -153,27 +153,27 @@ You can check whether my services are up on the [status page](https://status.rai
 <summary><strong>Stats</strong>: contributions, languages, streaks, and repository line counts</summary>
 
 <!-- STATS_START -->
-*Last successful refresh: **2026-12-29 07:23:21 UTC**. Scheduled every six hours.*
+*Last successful refresh: **2026-12-29 08:23:25 UTC**. Scheduled every six hours.*
 
 [![Stats refresh](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-stats.yml/badge.svg)](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-stats.yml)
 [![Freshness checks](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-health.yml/badge.svg)](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-health.yml)
 
-**4,762 contributions since 2025-02-17** · **10 day current streak** · **54 day longest streak**
+**4,833 contributions since 2025-02-17** · **11 day current streak** · **54 day longest streak**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/stats-dark.svg?v=a5e4b722412ff164">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/stats-light.svg?v=f913fa3b17b917c2">
-  <img alt="GitHub activity with explicit date ranges" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/stats-light.svg?v=f913fa3b17b917c2" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/stats-dark.svg?v=b45a6752c54be1f2">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/stats-light.svg?v=75add3e4663bfd69">
+  <img alt="GitHub activity with explicit date ranges" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/stats-light.svg?v=75add3e4663bfd69" width="400">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/top-langs-dark.svg?v=9e92cbb4f7e73040">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/top-langs-light.svg?v=11908f8481620bda">
-  <img alt="Languages by bytes in public source repositories" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/top-langs-light.svg?v=11908f8481620bda" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/top-langs-dark.svg?v=ddd5bc8dbe158f43">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/top-langs-light.svg?v=08f2e707a608a5e5">
+  <img alt="Languages by bytes in public source repositories" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/top-langs-light.svg?v=08f2e707a608a5e5" width="400">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/streak-dark.svg?v=ba80a66e33ec0768">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/streak-light.svg?v=365af30304f538be">
-  <img alt="Total contributions, current streak, and longest streak" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@fc863c67fb2b637e3149ea04b5a45d8005f69a0b/streak-light.svg?v=365af30304f538be" width="690">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/streak-dark.svg?v=00c4c33bcfe37908">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/streak-light.svg?v=713b86398540cd11">
+  <img alt="Total contributions, current streak, and longest streak" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/streak-light.svg?v=713b86398540cd11" width="690">
 </picture>
 
 Counts follow GitHub’s contribution calendar; private contributions follow profile visibility.
