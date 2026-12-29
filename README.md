@@ -101,7 +101,6 @@ on a schedule.
 | [sre-reference-app-gke](https://github.com/JadenRazo/sre-reference-app-gke) | The SRE Reference App service rebuilt on GKE Autopilot, with SLO burn-rate alerts, keyless deploys, and a measured failure experiment. A short lab from December 2026. |
 | [ssm-access-workbench](https://github.com/JadenRazo/ssm-access-workbench) | PowerShell toolkit for MobaXterm SSH/SFTP to Linux EC2 through IAM Identity Center and Session Manager, with scoped IAM policies and console runbooks. |
 | [aws-supply-chain-security](https://github.com/JadenRazo/aws-supply-chain-security) | Container supply-chain stack with syft SBOMs, grype scans, and keyless cosign signing through GitHub OIDC. |
-| [zeroday-release-verifier](https://github.com/JadenRazo/zeroday-release-verifier) | Verifies public release files and patch notes against supplied SHA-256 hashes; a delivery check, not a build or signing system. |
 | [azure-hub-spoke-network](https://github.com/JadenRazo/azure-hub-spoke-network) | Archived Azure hub-and-spoke Terraform lab retained as a code-study reference, not represented as a live environment. |
 | [initializing-ad](https://github.com/JadenRazo/initializing-ad) | Archived Active Directory homelab documenting AD DS, DNS, user provisioning, domain join, and file sharing. |
 
@@ -120,7 +119,7 @@ on a schedule.
 | :-- | :-- |
 | [ServerPlugins](https://github.com/JadenRazo/ServerPlugins) | Archived suite of 24 interconnected Paper plugins covering claims, economy, events, administration, backpacks, arcade games, and parkour. |
 | [SurvivalCore](https://github.com/JadenRazo/SurvivalCore) | Archived experimental Paper patch set: an unsupported code-study reference with no claimed verified build or benchmarks. |
-| [Quiz-Bot](https://github.com/JadenRazo/Quiz-Bot) | Archived Discord bot that turns LLM-generated questions into educational quiz games. |
+| [Quiz-Bot](https://github.com/JadenRazo/Quiz-Bot) | Discord bot that turns LLM-generated questions into educational quiz games. You run it yourself; there is no hosted bot. |
 
 </details>
 
