@@ -144,36 +144,36 @@ You can check whether my services are up on the [status page](https://status.rai
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4284fe5abea32b6ff093ddd57804a9354a7c9d4e/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4284fe5abea32b6ff093ddd57804a9354a7c9d4e/github-snake.svg">
-  <img alt="A snake eating Jaden Razo's GitHub contribution graph, with a running count of contributions consumed over the past year" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@4284fe5abea32b6ff093ddd57804a9354a7c9d4e/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@24b4fee8e95299cbe0e5d67bbf6f971cd6515de7/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@24b4fee8e95299cbe0e5d67bbf6f971cd6515de7/github-snake.svg">
+  <img alt="A snake eating Jaden Razo's GitHub contribution graph, with a running count of contributions consumed over the past year" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@24b4fee8e95299cbe0e5d67bbf6f971cd6515de7/github-snake.svg">
 </picture>
 
 <details>
 <summary><strong>Stats</strong>: contributions, languages, streaks, and repository line counts</summary>
 
 <!-- STATS_START -->
-*Last successful refresh: **2026-12-29 08:23:25 UTC**. Scheduled every six hours.*
+*Last successful refresh: **2026-12-29 20:08:39 UTC**. Scheduled every six hours.*
 
 [![Stats refresh](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-stats.yml/badge.svg)](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-stats.yml)
 [![Freshness checks](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-health.yml/badge.svg)](https://github.com/JadenRazo/JadenRazo/actions/workflows/profile-health.yml)
 
-**4,833 contributions since 2025-02-17** · **11 day current streak** · **54 day longest streak**
+**4,890 contributions since 2025-02-17** · **11 day current streak** · **54 day longest streak**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/stats-dark.svg?v=b45a6752c54be1f2">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/stats-light.svg?v=75add3e4663bfd69">
-  <img alt="GitHub activity with explicit date ranges" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/stats-light.svg?v=75add3e4663bfd69" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/stats-dark.svg?v=5dea279fe841156f">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/stats-light.svg?v=edc0e22b899c40ca">
+  <img alt="GitHub activity with explicit date ranges" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/stats-light.svg?v=edc0e22b899c40ca" width="400">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/top-langs-dark.svg?v=ddd5bc8dbe158f43">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/top-langs-light.svg?v=08f2e707a608a5e5">
-  <img alt="Languages by bytes in public source repositories" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/top-langs-light.svg?v=08f2e707a608a5e5" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/top-langs-dark.svg?v=326d6a984a6aa842">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/top-langs-light.svg?v=bf7a8358cbbe6902">
+  <img alt="Languages by bytes in public source repositories" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/top-langs-light.svg?v=bf7a8358cbbe6902" width="400">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/streak-dark.svg?v=00c4c33bcfe37908">
-  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/streak-light.svg?v=713b86398540cd11">
-  <img alt="Total contributions, current streak, and longest streak" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@f97b39aedd3ef2ae2a1e851b15a714658c270414/streak-light.svg?v=713b86398540cd11" width="690">
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/streak-dark.svg?v=a3f16efbe0d5cd66">
+  <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/streak-light.svg?v=a23656817cbfc750">
+  <img alt="Total contributions, current streak, and longest streak" src="https://cdn.jsdelivr.net/gh/JadenRazo/JadenRazo@05efc31040044a17bc9ebc857f69520d1e511937/streak-light.svg?v=a23656817cbfc750" width="690">
 </picture>
 
 Counts follow GitHub’s contribution calendar; private contributions follow profile visibility.
